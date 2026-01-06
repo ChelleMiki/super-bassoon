@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Booking</title>
+</head>
+<body>
+    You have successfully booked your stay! We look forward to welcoming you soon.
+        <!-- Theme toggle: injects button into header and persists choice -->
+        <script>
+        (function(){
+            var STORAGE_KEY = 'olc-dark';
+            function applyStored(){ try{ var val = localStorage.getItem(STORAGE_KEY); if(val === 'on') document.documentElement.classList.add('dark-mode'); else document.documentElement.classList.remove('dark-mode'); }catch(e){} }
+            function toggle(btn){ var now = document.documentElement.classList.toggle('dark-mode'); try{ localStorage.setItem(STORAGE_KEY, now ? 'on' : 'off'); }catch(e){} if(btn) btn.setAttribute('aria-pressed', now ? 'true' : 'false'); btn && (btn.textContent = now ? '☀️' : '🌙'); }
+            function makeButton(){ var header = document.querySelector('header'); if(!header) return; if(document.getElementById('themeToggle')) return; var btn = document.createElement('button'); btn.id = 'themeToggle'; btn.className = 'theme-toggle'; btn.type = 'button'; btn.setAttribute('aria-label','Toggle dark mode'); btn.addEventListener('click', function(){ toggle(btn); }); applyStored(); btn.setAttribute('aria-pressed', document.documentElement.classList.contains('dark-mode') ? 'true' : 'false'); btn.textContent = document.documentElement.classList.contains('dark-mode') ? '☀️' : '🌙'; var cta = header.querySelector('.cta-button'); if(cta) header.insertBefore(btn, cta); else header.appendChild(btn); }
+            if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', makeButton); else makeButton();
+        })();
+        </script>
+</body>
+</html>

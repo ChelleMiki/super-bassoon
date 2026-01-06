@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Outdoor Living Centre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="title">Outdoor Living Centre</h1>
+        <nav class="pages">
+            <div class="logo"><a href="index.html" aria-label="Home"><img src="assets/logo.svg" alt="Outdoor Living Centre logo"></a></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="OLCaccomodations.html">Accommodations</a></li>
+                <li><a href="OLCactivities.html">Activities</a></li>
+                <li><a href="OLCnewsAndEvents.html">News & Events</a></li>
+                <li class="active"><a href="OLCcontact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="OLCbooking.html" class="cta-button">Book Now</a>
+    </header>
+
+    <main id="root">
+        <section class="page-header">
+            <h2>Get In Touch</h2>
+            <p>We're here to help you plan your perfect serene escape. Contact us with any questions or special requests.</p>
+        </section>
+
+        <section class="contact-layout">
+            <div class="contact-form-container card">
+                <h3>Send Us a Message</h3>
+                <p>We'd love to hear from you. Please fill out the form below and we'll contact your email address.</p>
+                <form class="contact-form">
+                    <table role="presentation">
+                        <tr>
+                    <td><label for="name">Name:</label></td>
+                    <td><input type="text" id="name" name="name" required></td>
+                        </tr>
+                        <tr>
+                    <td><label for="email">Email:</label></td>
+                    <td><input type="email" id="email" name="email" required></td>
+                        </tr>
+                        <tr>
+                    <td><label for="subject">Subject:</label></td>
+                    <td><input type="text" id="subject" name="subject"></td>
+                        </tr>
+                        <tr>
+                    <td><label for="message">Message:</label></td>
+                    <td><textarea id="message" name="message" rows="6" required></textarea></td>
+                        </tr>
+                    </table>
+                    
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info-container">
+                <h3>Contact Details</h3>
+                <p><strong>Phone:</strong> (123) 456-7890</p>
+                <p><strong>Email:</strong> info@outdoorliving.com</p>
+                <p><strong>Address:</strong><br> 123 Tranquil Glade Road<br> Nature Reserve, Co. Down</p>
+
+                <hr>
+
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <img class="social-icon" src="assets/instagram.png" alt="Instagram Icon">
+                    <img class="social-icon" src="assets/facebook.png" alt="Facebook Icon">
+                    <img class="social-icon" src="assets/pinterest.png" alt="Pinterest Icon">
+                    <img class="social-icon" src="assets/linkedin.png" alt="LinkedIn Icon">
+                    <a class="social-credits" href="https://www.flaticon.com/free-icons/instagram-logo" title="instagram logo icons">Instagram logo icons created by Pixel perfect - Flaticon</a>
+                    <a class="social-credits" href="https://www.flaticon.com/free-icons/facebook" title="facebook icons">Facebook icons created by Freepik - Flaticon</a>
+                    <a class="social-credits" href="https://www.flaticon.com/free-icons/pinterest" title="pinterest icons">Pinterest icons created by Freepik - Flaticon</a>
+                    <a class="social-credits" href="https://www.flaticon.com/free-icons/linkedin" title="linkedin icons">LinkedIn icons created by Freepik - Flaticon</a>
+                </div>
+            </div>
+
+<div class="map">
+    <h3>Find us here!</h3>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2305.1616738650764!2d-6.941256923072621!3d54.706778672069724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x486065ff1ef33ed5%3A0x1ba73708d9fbc8c8!2sSperrinview%20Glamping!5e0!3m2!1sen!2sus!4v1763722670585!5m2!1sen!2sus" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Outdoor Living Centre. All rights reserved.</p>
+    </footer>
+        <script src="assets/bundle.js"></script>
+        <script>
+            if (window.__OLC_AUTOMATED_TEST && window.__OLC_AUTOMATED_TEST_PAGE === 'contact') {
+                var s = document.createElement('script'); s.src = 'assets/contactTest.js'; document.body.appendChild(s);
+            }
+        </script>
+    <script src="assets/theme-toggle.js"></script>
+</body>
+</html>
